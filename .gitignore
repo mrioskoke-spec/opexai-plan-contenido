@@ -1,0 +1,3 @@
+.DS_Store
+# contiene notas internas del itinerario; no se publica
+build_*.py
