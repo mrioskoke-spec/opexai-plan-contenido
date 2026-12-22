@@ -3,6 +3,7 @@
 Página web con el calendario de contenido vigente de Opexai (Agencia ERRE).
 
 - `index.html` — portada con la lista de quincenas.
+- `diciembre-q2.html` — segunda quincena de diciembre 2026 (Semana 19 y 20).
 - `diciembre-q1.html` — primera quincena de diciembre 2026 (Semana 17 y 18).
 - `assets/img/`, `assets/video/` — piezas finales (jpg 1080px) y reels.
 
